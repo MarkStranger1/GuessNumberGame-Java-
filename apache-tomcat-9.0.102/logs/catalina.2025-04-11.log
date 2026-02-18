@@ -1,0 +1,49 @@
+11-Apr-2025 12:45:35.800 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Имя версии сервера:    Apache Tomcat/9.0.102
+11-Apr-2025 12:45:35.806 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Сервер собран:         Mar 3 2025 19:33:14 UTC
+11-Apr-2025 12:45:35.809 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Номер версии сервера:  9.0.102.0
+11-Apr-2025 12:45:35.809 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 10
+11-Apr-2025 12:45:35.809 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Версия ОС:             10.0
+11-Apr-2025 12:45:35.810 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Архитектура:           amd64
+11-Apr-2025 12:45:35.810 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+11-Apr-2025 12:45:35.810 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Версия JVM:            17.0.7+8-LTS-224
+11-Apr-2025 12:45:35.810 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Производитель JVM:     Oracle Corporation
+11-Apr-2025 12:45:35.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102
+11-Apr-2025 12:45:35.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102
+11-Apr-2025 12:45:35.830 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-Apr-2025 12:45:35.830 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+11-Apr-2025 12:45:35.831 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+11-Apr-2025 12:45:35.836 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-Apr-2025 12:45:35.836 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-Apr-2025 12:45:35.837 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-Apr-2025 12:45:35.837 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-Apr-2025 12:45:35.838 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\conf\logging.properties
+11-Apr-2025 12:45:35.838 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-Apr-2025 12:45:35.838 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+11-Apr-2025 12:45:35.839 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+11-Apr-2025 12:45:35.839 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+11-Apr-2025 12:45:35.840 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+11-Apr-2025 12:45:35.840 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102
+11-Apr-2025 12:45:35.840 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102
+11-Apr-2025 12:45:35.841 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\temp
+11-Apr-2025 12:45:35.849 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.1] using APR version [1.7.4].
+11-Apr-2025 12:45:35.850 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+11-Apr-2025 12:45:35.850 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+11-Apr-2025 12:45:35.870 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.14 4 Jun 2024]
+11-Apr-2025 12:45:36.195 INFO [main] org.apache.coyote.AbstractProtocol.init Инициализация ProtocolHandler ["http-nio-8080"]
+11-Apr-2025 12:45:36.243 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [763] milliseconds
+11-Apr-2025 12:45:36.334 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-Apr-2025 12:45:36.334 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.102]
+11-Apr-2025 12:45:36.375 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\webapps\guess-number-game.war]
+11-Apr-2025 12:45:37.232 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\webapps\guess-number-game.war] has finished in [854] ms
+11-Apr-2025 12:45:37.234 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Установка веб приложения в папку [C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\webapps\docs]
+11-Apr-2025 12:45:37.312 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\webapps\docs] has finished in [78] ms
+11-Apr-2025 12:45:37.312 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Установка веб приложения в папку [C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\webapps\examples]
+11-Apr-2025 12:45:38.027 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\webapps\examples] has finished in [714] ms
+11-Apr-2025 12:45:38.028 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Установка веб приложения в папку [C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\webapps\host-manager]
+11-Apr-2025 12:45:38.097 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\webapps\host-manager] has finished in [68] ms
+11-Apr-2025 12:45:38.097 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Установка веб приложения в папку [C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\webapps\manager]
+11-Apr-2025 12:45:38.158 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\webapps\manager] has finished in [61] ms
+11-Apr-2025 12:45:38.158 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Установка веб приложения в папку [C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\webapps\ROOT]
+11-Apr-2025 12:45:38.199 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\User\Desktop\Файлы\Учеба\Универ\8 семестр\Объектно-распределенная обработка\LR_03\apache-tomcat-9.0.102\webapps\ROOT] has finished in [41] ms
+11-Apr-2025 12:45:38.206 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+11-Apr-2025 12:45:38.259 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2015] milliseconds
